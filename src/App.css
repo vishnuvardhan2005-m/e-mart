@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+body {
+  background-color: aliceblue;
+}
+.navSection {
+  border: 1px solid #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Perfect vertical alignment */
+  background-color: #1f1f1f;
+  color: white;
+  height: 70px;
+  padding: 0 30px; /* More space on left & right */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Logo */
+.title h2 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffdd57; /* Golden accent */
+  margin: 0;
+}
+
+/* Search Bar */
+.search input {
+  padding: 10px 15px;
+  width: 280px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background-color: #514949;
+  color: white;
+  font-size: 15px;
+}
+
+.search input::placeholder {
+  color: rgb(238, 235, 235);
+}
+
+/* User section */
+.user {
+  display: flex;
+  gap: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.user div {
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.user div:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
+
+.proSection {
+  display: flex;
+  background-color: white;
+}
+.imgBox {
+  width: 80%;
+  padding-left: 20px;
+}
+.proImage {
+  width: 80%;
+}
+.proTitle h2 {
+  margin: 10px;
+}
+.subMenu ul li {
+  list-style: none;
+  margin: 25px;
+  margin-top: 10px;
+}
+.subMenu {
+  background-color: grey;
+  color: aliceblue;
+  height: 50px;
+}
+.subMenu ul {
+  display: inline-flex;
+}
+.PageSection {
+  display: grid;
+  grid-template-columns: repeat(4, 300px);
+  gap: 10px;
+}
+
+.PageImg {
+  width: 250px;
+  height: 250px;
+}
+.PageImg img {
+  width: 100%;
+}
+.ind-image {
+  width: 500px;
+  height: 500px;
+}
+.ind-image img {
+  width: 100%;
+}
+.ind-section {
+  display: flex;
+  gap: 20px;
+  margin: 20px;
+}
+.proModel {
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.ind-image img {
+  border: 1px solid black;
+  padding: 10px;
+  background-color: white;
+}
+.ind-details {
+  width: 50%;
+}
+.ind-details h2 {
+  margin-bottom: 20px;
+}
+.ind-details h3 {
+  margin-bottom: 10px;
+}
+.ind-details p {
+  margin-bottom: 20px;
+}
+.ind-details button {
+  padding: 10px;
+  background-color: lightblue;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.ind-details button:hover {
+  background-color: rgb(230, 225, 219);
+}
+
+.fullpage {
+  display: flex;
+}
+.pro-selected {
+  width: 30%;
+  border: 1px solid black;
+}
+.pro-input input {
+  margin: 10px;
+}
+
+ul li {
+  color: white;
+}
+.cart {
+  color: white;
+}
+.cart spam {
+  color: red;
+}
